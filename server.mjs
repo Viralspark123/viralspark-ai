@@ -3,7 +3,7 @@ dotenv.config();
 const app = express();
 app.use(cors()); app.use(express.json()); app.use(express.static('.'));
 const KEY = process.env.GROQ_API_KEY;
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 // UNIQUE AI MODEL - NOBODY HAS THIS - Quantum Ensemble
 async function VIRAL_QUANTUM_1(prompt, type="general"){
